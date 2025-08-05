@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Auriculares inalámbricos",
+    "description": "Auriculares Bluetooth con cancelación de ruido y batería de larga duración.",
+    "code": "AUR123",
+    "price": 4999.99,
+    "status": true,
+    "stock": 25,
+    "category": "audio",
+    "thumbnails": [
+      "imagen1.jpg",
+      "imagen2.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Teclado mecánico RGB",
+    "description": "Teclado con switches azules, retroiluminación RGB y diseño ergonómico.",
+    "code": "TEC456",
+    "price": 7999.5,
+    "status": true,
+    "stock": 15,
+    "category": "periféricos",
+    "thumbnails": [
+      "imagen1.jpg",
+      "imagen2.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Auriculares Bluetooth NovaBeat X5",
+    "description": "Auriculares Bluetooth con cancelación activa de ruido, 30 horas de autonomía y micrófono dual para llamadas nítidas. Diseño ergonómico y resistente al agua (IPX5), ideales para uso urbano o entrenamiento.",
+    "code": "AUR123",
+    "price": 5000.99,
+    "status": true,
+    "stock": 25,
+    "category": "audio",
+    "thumbnails": [
+      "imagen1.jpg",
+      "imagen2.jpg"
+    ]
+  }
+]
